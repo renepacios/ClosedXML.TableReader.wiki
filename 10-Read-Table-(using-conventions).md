@@ -20,9 +20,9 @@ And we could read table
 ```csharp 
   byte[] file = System.IO.File.ReadAllBytes([ExcelPath])
 
-            var wb = new ClosedXML.Excel.XLWorkbook(new MemoryStream(file));
+  var wb = new ClosedXML.Excel.XLWorkbook(new MemoryStream(file));
 
-            IEnumerable<SimpleTable> data = wb.ReadTable<SimpleTable>(1); // indicate excel sheet
+  IEnumerable<SimpleTable> data = wb.ReadTable<SimpleTable>(1); // indicate excel sheet
 ```
 >We have to indicate number of sheet where is the table. (First Excel document sheet is number 1)  
 
