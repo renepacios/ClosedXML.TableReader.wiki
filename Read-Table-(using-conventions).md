@@ -1,6 +1,3 @@
-
-## Read Table (using conventions)
-
 By default, library read table from first column and row used and assume that columns titles are in first row. 
 For this sample we have next Excel table:
 
