@@ -6,7 +6,7 @@ ClosedXml is an amazing .NET library to manage Excel files based on [OpenXML Sta
 
 You Can:
 * [Read Table (using conventions)](https://github.com/rene15009/ClosedXML.TableReader/wiki/10-Read-Table-(using-conventions))
-* [Using DataAnotations to identify excel columns] (https://github.com/rene15009/ClosedXML.TableReader/wiki/20---Data-Anotations)
-* [Math columns with object property by column name] (https://github.com/rene15009/ClosedXML.TableReader/wiki/30-Use-anotations-to-read-table-without-title)
-* [Define convert functions to typed data from Excel] (https://github.com/rene15009/ClosedXML.TableReader/wiki/40-Data-transformations)
+* [Using DataAnotations to identify excel columns](https://github.com/rene15009/ClosedXML.TableReader/wiki/20---Data-Anotations)
+* [Math columns with object property by column name](https://github.com/rene15009/ClosedXML.TableReader/wiki/30-Use-anotations-to-read-table-without-title)
+* [Define convert functions to typed data from Excel](https://github.com/rene15009/ClosedXML.TableReader/wiki/40-Data-transformations)
   <br>
