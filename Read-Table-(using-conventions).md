@@ -1,7 +1,7 @@
 By default, library read table from first column and row used and assume that columns titles are in first row. 
 For this sample we have next Excel table:
 
-![](./images/SimpleTable.png?raw=true)
+![](https://github.com/rene15009/ClosedXML.TableReader/blob/master/docs/images/SimpleTable.png?raw=true)
 
 We define this VO class:
 ```csharp 
