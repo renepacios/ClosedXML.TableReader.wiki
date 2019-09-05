@@ -22,7 +22,7 @@ We have to modify VO class like that
 ```
   <br>
 
-**_Don't forget say library that first row isn't a title in ReadOptions_**
+**_Don't forget indicate to library that first row isn't a title in ReadOptions_**
 
 ```csharp
   var data = wb.ReadTable<SimpleTable>(1,
